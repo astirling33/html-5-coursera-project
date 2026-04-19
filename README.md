@@ -1,1 +1,1 @@
-# html-5-coursera-project
+# html-5-animal-crossing-coursera-project
